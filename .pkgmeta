@@ -1,0 +1,13 @@
+package-as: iZeroth_Yell
+enable-nolib-creation: no
+
+required-dependencies:
+  - izeroth
+
+optional-dependencies:
+  - aznet
+
+ignore:
+  - .github
+  - .gitignore
+  - .pkgmeta

@@ -1,0 +1,14 @@
+## Interface: 16001, 120100, 120105, 11509
+## Title: iZeroth: Yell
+## Notes: An app for the iZeroth phone. The world's chatter as a live feed to scroll while you wait for the zeppelin.
+## Author: Topping
+## Version: @project-version@
+## IconTexture: Interface\AddOns\iZeroth\Media\i-megaphone
+## Category-enUS: Chat & Communication
+## X-Category: Chat & Communication
+## X-Website: https://github.com/Topping/iZeroth_Yell
+## Dependencies: iZeroth
+## OptionalDeps: AzNet
+## SavedVariables: iZerothYellDB
+
+Yell.lua
