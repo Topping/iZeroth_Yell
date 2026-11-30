@@ -1,6 +1,6 @@
 ## Interface: 16001, 120100, 120105, 11509
 ## Title: iZeroth: Yell
-## Notes: An app for the iZeroth phone. The world's chatter as a live feed to scroll while you wait for the zeppelin.
+## Notes: An app for the iZeroth phone. The world's chatter as a live feed to scroll while you wait for the zeppelin. With AzNet: yell to other players across the mesh.
 ## Author: Topping
 ## Version: @project-version@
 ## IconTexture: Interface\AddOns\iZeroth\Media\i-megaphone

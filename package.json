@@ -1,0 +1,9 @@
+{
+  "name": "izeroth-yell-dev",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Dev-only tests for the iZeroth: Yell addon. Needs sibling checkouts ../AzNet (with node_modules) and ../iZeroth. Not part of the packaged addon.",
+  "scripts": {
+    "test": "node --test test/"
+  }
+}

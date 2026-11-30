@@ -11,3 +11,5 @@ ignore:
   - .github
   - .gitignore
   - .pkgmeta
+  - test
+  - package.json
